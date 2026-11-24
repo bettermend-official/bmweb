@@ -21,6 +21,8 @@ import {
   Sparkles,
   ChevronRight,
   HelpCircle,
+  Briefcase,
+  CreditCard,
 } from "lucide-react";
 
 export default function ContactPage() {
@@ -105,10 +107,10 @@ export default function ContactPage() {
                   Direct ticket tracking for orders, refunds, and inquiries.
                 </p>
                 <a
-                  href="mailto:support@bettermend.com"
+                  href="mailto:support@bettermend.in"
                   className="inline-block text-xs font-bold text-[#030C54] hover:underline pt-1"
                 >
-                  support@bettermend.com
+                  support@bettermend.in
                 </a>
               </div>
             </div>
@@ -120,16 +122,16 @@ export default function ContactPage() {
               </div>
               <div className="space-y-1 text-left">
                 <h4 className="text-base font-black font-heading text-slate-950">
-                  Partner Growth Desk
+                  Merchant &amp; Vendor Desk
                 </h4>
                 <p className="text-xs text-slate-600 font-sans">
-                  Store POS integration, catalog assistance, and rider registration.
+                  Store onboarding, retail partnerships, and vendor registration.
                 </p>
                 <a
-                  href="mailto:partners@bettermend.com"
+                  href="mailto:vendor@bettermend.in"
                   className="inline-block text-xs font-bold text-[#030C54] hover:underline pt-1"
                 >
-                  partners@bettermend.com
+                  vendor@bettermend.in
                 </a>
               </div>
             </div>
@@ -262,11 +264,12 @@ export default function ContactPage() {
                         onChange={(e) => setFormData({ ...formData, category: e.target.value })}
                         className="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-900 focus:outline-none focus:border-[#030C54] focus:bg-white transition-all font-sans"
                       >
-                        <option value="support">Customer Support &amp; Orders</option>
-                        <option value="merchant">Merchant &amp; Store Onboarding</option>
-                        <option value="delivery">Delivery Partner Fleet</option>
-                        <option value="taxi">Taxi &amp; Cab Driver Support</option>
-                        <option value="technician">Technicians &amp; Home Services</option>
+                        <option value="support">Customer Support &amp; Orders (support@bettermend.in)</option>
+                        <option value="vendor">Merchant &amp; Store Onboarding (vendor@bettermend.in)</option>
+                        <option value="vendorsupport">Vendor Support Desk (vendorsupport@bettermend.in)</option>
+                        <option value="pilotsupport">Delivery Pilot &amp; Fleet (pilotsupport@bettermend.in)</option>
+                        <option value="accounts">Accounts &amp; Billing (accounts@bettermend.in)</option>
+                        <option value="hr">Human Resources &amp; Careers (hr@bettermend.in)</option>
                         <option value="grievance">Privacy &amp; Legal Grievance</option>
                       </select>
                     </div>
@@ -308,6 +311,187 @@ export default function ContactPage() {
             </div>
           </div>
 
+        </div>
+      </section>
+
+      {/* 3.5 Official Departmental Email Directory */}
+      <section className="py-2.5 sm:py-3.5 px-3 sm:px-6 lg:px-8 w-full max-w-[1536px] 2xl:max-w-[1720px] mx-auto">
+        <div className="bg-white rounded-[24px] sm:rounded-[32px] p-6 sm:p-8 lg:p-10 border border-slate-200/80 shadow-sm">
+          <div className="text-left mb-6 sm:mb-8 border-b border-slate-100 pb-4">
+            <span className="text-[11px] sm:text-xs font-black uppercase tracking-widest text-[#030C54] bg-blue-50 px-3 py-1 rounded-full">
+              Direct Desks
+            </span>
+            <h2 className="text-xl sm:text-3xl font-black uppercase font-heading text-slate-950 mt-2 tracking-tight">
+              Official Department Email Directory
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600 mt-1 font-sans">
+              Reach out directly to the specialized desk handling your query for the fastest resolution.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+            {/* 1. Customer Support */}
+            <div className="p-5 rounded-2xl bg-slate-50/80 border border-slate-200/80 hover:border-[#030C54]/30 hover:bg-white hover:shadow-md transition-all text-left space-y-2 group">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-xl bg-blue-50 text-[#030C54] flex items-center justify-center shrink-0 group-hover:bg-[#030C54] group-hover:text-white transition-colors">
+                  <Headphones size={20} />
+                </div>
+                <div>
+                  <h3 className="text-sm font-black font-heading text-slate-950">
+                    Customer Support
+                  </h3>
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                    Orders &amp; Tracking
+                  </span>
+                </div>
+              </div>
+              <p className="text-xs text-slate-600 font-sans leading-relaxed">
+                Multi-store orders, cancellations, live tracking assistance, and general customer care.
+              </p>
+              <a
+                href="mailto:support@bettermend.in"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#030C54] hover:underline pt-1"
+              >
+                <MdEmail size={14} />
+                <span>support@bettermend.in</span>
+              </a>
+            </div>
+
+            {/* 2. Vendor Onboarding */}
+            <div className="p-5 rounded-2xl bg-slate-50/80 border border-slate-200/80 hover:border-[#030C54]/30 hover:bg-white hover:shadow-md transition-all text-left space-y-2 group">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-xl bg-blue-50 text-[#030C54] flex items-center justify-center shrink-0 group-hover:bg-[#030C54] group-hover:text-white transition-colors">
+                  <FaHouse size={18} />
+                </div>
+                <div>
+                  <h3 className="text-sm font-black font-heading text-slate-950">
+                    Merchant Onboarding
+                  </h3>
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                    New Partners
+                  </span>
+                </div>
+              </div>
+              <p className="text-xs text-slate-600 font-sans leading-relaxed">
+                Store registration, retail partnerships, catalog integration, and business collaboration.
+              </p>
+              <a
+                href="mailto:vendor@bettermend.in"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#030C54] hover:underline pt-1"
+              >
+                <MdEmail size={14} />
+                <span>vendor@bettermend.in</span>
+              </a>
+            </div>
+
+            {/* 3. Vendor Support */}
+            <div className="p-5 rounded-2xl bg-slate-50/80 border border-slate-200/80 hover:border-[#030C54]/30 hover:bg-white hover:shadow-md transition-all text-left space-y-2 group">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-xl bg-blue-50 text-[#030C54] flex items-center justify-center shrink-0 group-hover:bg-[#030C54] group-hover:text-white transition-colors">
+                  <ShieldCheck size={20} />
+                </div>
+                <div>
+                  <h3 className="text-sm font-black font-heading text-slate-950">
+                    Vendor Support Desk
+                  </h3>
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                    Active Merchants
+                  </span>
+                </div>
+              </div>
+              <p className="text-xs text-slate-600 font-sans leading-relaxed">
+                Store POS integration, menu &amp; inventory updates, order dispatch, and merchant portal.
+              </p>
+              <a
+                href="mailto:vendorsupport@bettermend.in"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#030C54] hover:underline pt-1"
+              >
+                <MdEmail size={14} />
+                <span>vendorsupport@bettermend.in</span>
+              </a>
+            </div>
+
+            {/* 4. Delivery Pilot Support */}
+            <div className="p-5 rounded-2xl bg-slate-50/80 border border-slate-200/80 hover:border-[#030C54]/30 hover:bg-white hover:shadow-md transition-all text-left space-y-2 group">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-xl bg-blue-50 text-[#030C54] flex items-center justify-center shrink-0 group-hover:bg-[#030C54] group-hover:text-white transition-colors">
+                  <Bike size={20} />
+                </div>
+                <div>
+                  <h3 className="text-sm font-black font-heading text-slate-950">
+                    Delivery Pilot Support
+                  </h3>
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                    Fleet &amp; Drivers
+                  </span>
+                </div>
+              </div>
+              <p className="text-xs text-slate-600 font-sans leading-relaxed">
+                Rider fleet onboarding, driver incentives, live route assistance, and taxi partner support.
+              </p>
+              <a
+                href="mailto:pilotsupport@bettermend.in"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#030C54] hover:underline pt-1"
+              >
+                <MdEmail size={14} />
+                <span>pilotsupport@bettermend.in</span>
+              </a>
+            </div>
+
+            {/* 5. Accounts & Billing */}
+            <div className="p-5 rounded-2xl bg-slate-50/80 border border-slate-200/80 hover:border-[#030C54]/30 hover:bg-white hover:shadow-md transition-all text-left space-y-2 group">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-xl bg-blue-50 text-[#030C54] flex items-center justify-center shrink-0 group-hover:bg-[#030C54] group-hover:text-white transition-colors">
+                  <CreditCard size={20} />
+                </div>
+                <div>
+                  <h3 className="text-sm font-black font-heading text-slate-950">
+                    Accounts &amp; Billing
+                  </h3>
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                    Financial Desk
+                  </span>
+                </div>
+              </div>
+              <p className="text-xs text-slate-600 font-sans leading-relaxed">
+                Merchant weekly payouts, invoice queries, GST reconciliation, and refund settlements.
+              </p>
+              <a
+                href="mailto:accounts@bettermend.in"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#030C54] hover:underline pt-1"
+              >
+                <MdEmail size={14} />
+                <span>accounts@bettermend.in</span>
+              </a>
+            </div>
+
+            {/* 6. Human Resources & Careers */}
+            <div className="p-5 rounded-2xl bg-slate-50/80 border border-slate-200/80 hover:border-[#030C54]/30 hover:bg-white hover:shadow-md transition-all text-left space-y-2 group">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-xl bg-blue-50 text-[#030C54] flex items-center justify-center shrink-0 group-hover:bg-[#030C54] group-hover:text-white transition-colors">
+                  <Briefcase size={20} />
+                </div>
+                <div>
+                  <h3 className="text-sm font-black font-heading text-slate-950">
+                    Human Resources &amp; Careers
+                  </h3>
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                    Talent &amp; Culture
+                  </span>
+                </div>
+              </div>
+              <p className="text-xs text-slate-600 font-sans leading-relaxed">
+                Job vacancies, career inquiries, internships, campus hiring, and team opportunities.
+              </p>
+              <a
+                href="mailto:hr@bettermend.in"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#030C54] hover:underline pt-1"
+              >
+                <MdEmail size={14} />
+                <span>hr@bettermend.in</span>
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 

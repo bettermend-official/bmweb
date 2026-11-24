@@ -76,8 +76,8 @@ export default function PrivacyPage() {
               <p className="text-xs sm:text-sm text-slate-700"><strong>Registered office:</strong> 1st Floor, Chemmili Complex, Valakolam, Tirurangadi, Malappuram - 676508, Kerala, India</p>
               <p className="text-xs sm:text-sm text-slate-700">
                 <strong>Email:</strong>{" "}
-                <a href="mailto:mubashirmanayath@bettermend.in" className="text-[#030C54] font-semibold underline hover:text-blue-800">
-                  mubashirmanayath@bettermend.in
+                <a href="mailto:support@bettermend.in" className="text-[#030C54] font-semibold underline hover:text-blue-800">
+                  support@bettermend.in
                 </a>
               </p>
             </div>
@@ -187,8 +187,8 @@ export default function PrivacyPage() {
             </h2>
             <p>
               Promotional messages are optional. They are never a condition for using the Platform. To stop them, use the opt-out link in the message, change the setting in the app, or write to us at{" "}
-              <a href="mailto:mubashirmanayath@bettermend.in" className="text-[#030C54] font-semibold underline hover:text-blue-800">
-                mubashirmanayath@bettermend.in
+              <a href="mailto:support@bettermend.in" className="text-[#030C54] font-semibold underline hover:text-blue-800">
+                support@bettermend.in
               </a>. Order and account messages are service messages and will continue.
             </p>
           </section>

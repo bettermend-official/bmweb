@@ -265,7 +265,14 @@ export default function RefundPage() {
               11. How to ask for a refund or complain
             </h2>
             <p>
-              Please report the problem in the app first. If you need more help, write to our Grievance Officer:
+              Please report the problem in the app first or write to our support desk at{" "}
+              <a href="mailto:support@bettermend.in" className="text-[#030C54] font-semibold underline hover:text-blue-800">
+                support@bettermend.in
+              </a>{" "}
+              (or for payment settlements at{" "}
+              <a href="mailto:accounts@bettermend.in" className="text-[#030C54] font-semibold underline hover:text-blue-800">
+                accounts@bettermend.in
+              </a>). If you need more help, write to our Grievance Officer:
             </p>
             <div className="p-4 sm:p-5 rounded-xl bg-slate-50 border border-slate-200/90 space-y-1">
               <p className="font-bold text-slate-950 text-sm sm:text-base">Mubashir Manayath</p>

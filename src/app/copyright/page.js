@@ -272,8 +272,8 @@ export default function CopyrightPage() {
               <p className="text-xs sm:text-sm text-slate-700">1st Floor, Chemmili Complex, Valakolam, Tirurangadi, Malappuram - 676508, Kerala, India</p>
               <p className="text-xs sm:text-sm text-slate-700">
                 <strong>Email:</strong>{" "}
-                <a href="mailto:mubashirmanayath@bettermend.in" className="text-[#030C54] font-semibold underline hover:text-blue-800">
-                  mubashirmanayath@bettermend.in
+                <a href="mailto:support@bettermend.in" className="text-[#030C54] font-semibold underline hover:text-blue-800">
+                  support@bettermend.in
                 </a>
               </p>
             </div>
