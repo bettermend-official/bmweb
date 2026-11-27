@@ -205,8 +205,11 @@ async function runTests() {
       });
     }
 
-    const fallbackDestination = config.fallbackUrl || "https://bettermend.in";
-    return Response.redirect(fallbackDestination, 307);
+    // 3. Desktop & Unsupported Devices (Smart Fallback Hub)
+    return new Response("<!DOCTYPE html><html><head><title>Download BetterMend App</title></head><body><h1>Get BetterMend</h1><a href=\"" + (config.googlePlayStoreUrl || "") + "\">Google Play</a><a href=\"" + (config.fallbackUrl || "https://bettermend.in") + "\">Explore Website</a></body></html>", {
+      status: 200,
+      headers: { ...NO_CACHE_HEADERS, "Content-Type": "text/html; charset=utf-8" },
+    });
   }
 
   // Scenario 1: iPhone + valid App Store URL -> Apple App Store redirect (307)
@@ -247,14 +250,14 @@ async function runTests() {
     "Scenario 4: Returns user-friendly Coming Soon page for Android"
   );
 
-  // Scenario 5: Desktop User-Agent -> Website fallback
+  // Scenario 5: Desktop User-Agent -> Smart Fallback Hub
   const testConfig5 = { ...STORE_CONFIG };
   const res5 = simulateGetRoute(desktopHeaders, testConfig5);
-  assert(res5.status === 307, "Scenario 5: Desktop User-Agent returns HTTP 307");
-  const loc5 = res5.headers.get("location");
+  assert(res5.status === 200, "Scenario 5: Desktop User-Agent returns HTTP 200 (Smart Fallback Hub)");
+  const body5 = await res5.text();
   assert(
-    loc5 === "https://bettermend.in" || loc5 === "https://bettermend.in/",
-    "Scenario 5: Redirects to website fallback (https://bettermend.in)"
+    body5.includes("Get BetterMend") && (body5.includes("Google Play") || body5.includes("Explore Website")),
+    "Scenario 5: Returns Smart Download Hub for Desktop/fallback with direct links"
   );
 
   // Scenario 6: Invalid store URL -> No open redirect; safe fallback
