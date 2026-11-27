@@ -31,8 +31,13 @@ export function detectPlatform(headers) {
     .replace(/"/g, "")
     .toLowerCase();
 
-  // 1. Android Detection (User-Agent or Client Hint)
-  if (/Android/i.test(ua) || secChUaPlatform === "android") {
+  // 1. Android Detection (User-Agent, Client Hint, WebViews, or Linux Mobile)
+  if (
+    /Android/i.test(ua) ||
+    secChUaPlatform === "android" ||
+    (/Linux/i.test(ua) && /Mobile/i.test(ua)) ||
+    /Dalvik|okhttp/i.test(ua)
+  ) {
     return "android";
   }
 
