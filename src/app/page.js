@@ -84,7 +84,9 @@ export default function HomePage() {
 
                 {/* Google Play Store Badge */}
                 <a
-                  href="#download"
+                  href="https://play.google.com/store/apps/details?id=com.bettermend"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-lg border border-white/90 bg-black/60 backdrop-blur-md text-white hover:bg-black/90 hover:scale-105 transition-all shadow-md"
                 >
                   <IoLogoGooglePlaystore className="w-5 h-5 shrink-0 text-white" />

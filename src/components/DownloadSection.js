@@ -29,7 +29,9 @@ export default function DownloadSection() {
             <div className="pt-4 flex flex-wrap items-center justify-center gap-4">
               {/* Google Play Store Badge */}
               <a
-                href="#"
+                href="https://play.google.com/store/apps/details?id=com.bettermend"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center gap-3.5 px-6 py-3.5 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/15 hover:border-white/30 text-white transition-all duration-300 hover:scale-105 shadow-lg"
               >
                 <IoLogoGooglePlaystore className="w-7 h-7 text-white shrink-0" />

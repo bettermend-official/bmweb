@@ -36,12 +36,11 @@ export const STORE_CONFIG = {
     process.env.NEXT_PUBLIC_APP_STORE_URL ||
     "",
 
-  // Google Play Store URL (e.g., https://play.google.com/store/apps/details?id=...)
-  // Leave empty until approved by Google
+  // Google Play Store URL
   googlePlayStoreUrl:
     process.env.PLAY_STORE_URL ||
     process.env.NEXT_PUBLIC_PLAY_STORE_URL ||
-    "",
+    "https://play.google.com/store/apps/details?id=com.bettermend",
 
   // Fallback destination for desktop browsers and unsupported devices
   fallbackUrl:
