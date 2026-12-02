@@ -66,6 +66,10 @@ async function runTests() {
     "Valid iTunes Apple Store URL accepted"
   );
   assert(
+    isAppleStoreUrlValid("https://testflight.apple.com/join/SqQNW6MF"),
+    "Valid Apple TestFlight URL accepted"
+  );
+  assert(
     !isAppleStoreUrlValid("http://apps.apple.com/app/bettermend"),
     "Insecure HTTP Apple URL rejected"
   );

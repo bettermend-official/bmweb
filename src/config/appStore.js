@@ -29,12 +29,11 @@
  */
 
 export const STORE_CONFIG = {
-  // Apple App Store URL (e.g., https://apps.apple.com/app/bettermend/id...)
-  // Leave empty until approved by Apple
+  // Apple App Store / TestFlight URL
   appleAppStoreUrl:
     process.env.APP_STORE_URL ||
     process.env.NEXT_PUBLIC_APP_STORE_URL ||
-    "",
+    "https://testflight.apple.com/join/SqQNW6MF",
 
   // Google Play Store URL
   googlePlayStoreUrl:
@@ -54,6 +53,7 @@ export const STORE_CONFIG = {
 export const ALLOWED_APPLE_DOMAINS = [
   "apps.apple.com",
   "itunes.apple.com",
+  "testflight.apple.com",
 ];
 
 export const ALLOWED_GOOGLE_DOMAINS = [

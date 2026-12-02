@@ -244,10 +244,10 @@ function renderDesktopFallbackResponse(config) {
         var playUrl = "${playUrl}";
         var appleUrl = "${appleUrl}";
 
-        if ((isAndroidPlatform || isTouchMobile) && playUrl) {
-          window.location.replace(playUrl);
-        } else if (isIosPlatform && appleUrl) {
+        if (isIosPlatform && appleUrl) {
           window.location.replace(appleUrl);
+        } else if ((isAndroidPlatform || isTouchMobile) && playUrl) {
+          window.location.replace(playUrl);
         }
       } catch (e) {}
     })();
