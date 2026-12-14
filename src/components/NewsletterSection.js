@@ -10,7 +10,7 @@ export default function NewsletterSection() {
     e.preventDefault();
     if (!email) return;
     setToast({
-      message: "Thank you for subscribing to BetterMend updates!",
+      message: "Thank you for subscribing to Bettermend updates!",
       type: "success",
     });
     setEmail("");

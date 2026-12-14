@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Refund and Cancellation Policy | BetterMend",
+  title: "Refund and Cancellation Policy | Bettermend",
   description: "Official Refund and Cancellation Policy of Bettermend Private Limited.",
 };
 
@@ -17,7 +17,7 @@ export default function RefundPage() {
             <div className="relative h-6 sm:h-7 w-32 sm:w-40 flex items-center">
               <Image
                 src="/bettermend wordmark.png"
-                alt="BetterMend Urban Services"
+                alt="Bettermend Urban Services"
                 fill
                 priority
                 className="object-contain object-left group-hover:opacity-95 transition-opacity"

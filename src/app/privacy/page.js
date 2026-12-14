@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Privacy Policy | BetterMend",
+  title: "Privacy Policy | Bettermend",
   description: "Official Privacy Policy of Bettermend Private Limited under the DPDP Act 2023.",
 };
 
@@ -17,7 +17,7 @@ export default function PrivacyPage() {
             <div className="relative h-6 sm:h-7 w-32 sm:w-40 flex items-center">
               <Image
                 src="/bettermend wordmark.png"
-                alt="BetterMend Urban Services"
+                alt="Bettermend Urban Services"
                 fill
                 priority
                 className="object-contain object-left group-hover:opacity-95 transition-opacity"

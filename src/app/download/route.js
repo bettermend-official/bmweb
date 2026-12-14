@@ -75,7 +75,7 @@ function renderComingSoonResponse(platform, fallbackUrl) {
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>BetterMend App – Coming Soon for ${platformName}</title>
+  <title>Bettermend App – Coming Soon for ${platformName}</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -192,9 +192,9 @@ function renderComingSoonResponse(platform, fallbackUrl) {
     </div>
     <h1>Launching Very Soon</h1>
     <p class="subtitle">
-      The BetterMend ${platformName} App is currently under final review and will be available on the ${storeName} shortly.
+      The Bettermend ${platformName} App is currently under final review and will be available on the ${storeName} shortly.
     </p>
-    <a href="${fallbackUrl}" class="btn">Explore BetterMend Website</a>
+    <a href="${fallbackUrl}" class="btn">Explore Bettermend Website</a>
     <div class="footer">
       Questions? Reach us at <a href="mailto:support@bettermend.in">support@bettermend.in</a>
     </div>
@@ -232,7 +232,7 @@ function renderDesktopFallbackResponse(config) {
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Download BetterMend App</title>
+  <title>Download Bettermend App</title>
   <script>
     // Smart Client-Side Auto-Redirect for Mobile Devices in Desktop Mode
     (function() {
@@ -389,7 +389,7 @@ function renderDesktopFallbackResponse(config) {
     <div class="brand-pill">
       <span>Official Mobile App</span>
     </div>
-    <h1>Get BetterMend</h1>
+    <h1>Get Bettermend</h1>
     <p class="description">
       Hyper-local multi-vendor shopping, quick deliveries, and trusted local services.
     </p>
@@ -432,7 +432,7 @@ function renderDesktopFallbackResponse(config) {
     </div>
 
     <div class="qr-box">
-      <img src="/bettermend-download-qr.png" alt="BetterMend Download QR" />
+      <img src="/bettermend-download-qr.png" alt="Bettermend Download QR" />
     </div>
     <p class="qr-label">Scan with your mobile phone to download</p>
 
@@ -487,6 +487,6 @@ export async function GET(request) {
   }
 
   // 3. Desktop & Unsupported Devices (Smart Fallback Landing Page)
-  // Renders the BetterMend Download Hub with instant client-side touchscreen auto-redirect
+  // Renders the Bettermend Download Hub with instant client-side touchscreen auto-redirect
   return renderDesktopFallbackResponse(STORE_CONFIG);
 }

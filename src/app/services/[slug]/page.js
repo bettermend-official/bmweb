@@ -53,16 +53,16 @@ const servicesData = {
     image: "/trasport.jpeg",
     
     summary:
-      "BetterMend Transportation is designed to connect people with convenient local and regional mobility options through one simple platform. From everyday commuting and local travel to larger group journeys, BetterMend brings different transportation options together within its wider super app ecosystem.",
+      "Bettermend Transportation is designed to connect people with convenient local and regional mobility options through one simple platform. From everyday commuting and local travel to larger group journeys, Bettermend brings different transportation options together within its wider super app ecosystem.",
     connectedOverview: {
       title: "Everyday Transportation, Connected",
       description:
-        "Getting around should not require managing multiple services or searching through different options. BetterMend is building a connected transportation experience that brings local mobility options closer to the people who need them. The goal is simple: make everyday transportation easier to discover, request and manage.",
+        "Getting around should not require managing multiple services or searching through different options. Bettermend is building a connected transportation experience that brings local mobility options closer to the people who need them. The goal is simple: make everyday transportation easier to discover, request and manage.",
 
     },
     optionsHeading: "Transportation Options",
     optionsSubheading:
-      "BetterMend Transportation is designed around a range of mobility options that can serve different travel needs.",
+      "Bettermend Transportation is designed around a range of mobility options that can serve different travel needs.",
     options: [
       {
         title: "Bikes",
@@ -92,32 +92,32 @@ const servicesData = {
     pillars: [
       {
         title: "Local and Regional Mobility",
-        desc: "BetterMend is designed to support transportation needs within cities as well as selected regional travel requirements. Whether you are travelling for work, visiting a nearby area, meeting family or simply moving around your community, the BetterMend transportation ecosystem is designed to make the experience simpler.",
+        desc: "Bettermend is designed to support transportation needs within cities as well as selected regional travel requirements. Whether you are travelling for work, visiting a nearby area, meeting family or simply moving around your community, the Bettermend transportation ecosystem is designed to make the experience simpler.",
       },
       {
         title: "A More Connected Transportation Experience",
-        desc: "BetterMend brings transportation into the wider super app experience. Customers can discover transportation alongside other everyday services such as Delivery, Workers and E Services. This connected approach is designed to reduce the need to move between multiple platforms for different everyday requirements. One platform. More ways to move.",
+        desc: "Bettermend brings transportation into the wider super app experience. Customers can discover transportation alongside other everyday services such as Delivery, Workers and E Services. This connected approach is designed to reduce the need to move between multiple platforms for different everyday requirements. One platform. More ways to move.",
       },
     ],
     features: [
       {
         title: "Pricing Approach",
-        desc: "BetterMend aims to create a transportation experience with clear and understandable pricing. The platform is designed to support transparent fare experiences and practical options for everyday commuters. Where applicable, pricing and fare policies may vary by service, location, time and transportation category.",
+        desc: "Bettermend aims to create a transportation experience with clear and understandable pricing. The platform is designed to support transparent fare experiences and practical options for everyday commuters. Where applicable, pricing and fare policies may vary by service, location, time and transportation category.",
       },
       {
         title: "GPS and Trip Visibility",
-        desc: "BetterMend Transportation is designed to support digital trip visibility through location based technology. Where available, customers can receive relevant trip information and transportation updates through the platform. Location and tracking features may vary depending on the service, vehicle and operating area.",
+        desc: "Bettermend Transportation is designed to support digital trip visibility through location based technology. Where available, customers can receive relevant trip information and transportation updates through the platform. Location and tracking features may vary depending on the service, vehicle and operating area.",
       },
       {
         title: "Safety and Support",
-        desc: "Safety is an important part of a connected transportation experience. BetterMend aims to provide appropriate support features for transportation services, including relevant trip information and safety assistance where available. Specific safety and support features may vary depending on the service and operating location.",
+        desc: "Safety is an important part of a connected transportation experience. Bettermend aims to provide appropriate support features for transportation services, including relevant trip information and safety assistance where available. Specific safety and support features may vary depending on the service and operating location.",
       },
       {
         title: "Built for Everyday Commuting",
-        desc: "From going to work and college to visiting family, shopping, attending appointments or travelling around your city, transportation is part of everyday life. BetterMend is designed to make these everyday journeys easier to discover and manage through one connected platform.",
+        desc: "From going to work and college to visiting family, shopping, attending appointments or travelling around your city, transportation is part of everyday life. Bettermend is designed to make these everyday journeys easier to discover and manage through one connected platform.",
       },
     ],
-    workflowHeading: "How BetterMend Transportation Works",
+    workflowHeading: "How Bettermend Transportation Works",
     workflow: [
       {
         step: "01",
@@ -132,7 +132,7 @@ const servicesData = {
       {
         step: "03",
         title: "Request a transportation option",
-        desc: "Submit your request through the BetterMend platform where the service is available.",
+        desc: "Submit your request through the Bettermend platform where the service is available.",
       },
       {
         step: "04",
@@ -152,63 +152,63 @@ const servicesData = {
     ],
     partnerSection: {
       title: "For Transportation Providers",
-      desc: "BetterMend is also building an ecosystem for transportation providers and local mobility operators. The goal is to create digital opportunities for eligible transportation providers to connect with customers and participate in a connected mobility network. If you operate a taxi, auto, passenger vehicle or other eligible transportation service, you can explore becoming part of the BetterMend transportation ecosystem, subject to applicable onboarding and service requirements.",
+      desc: "Bettermend is also building an ecosystem for transportation providers and local mobility operators. The goal is to create digital opportunities for eligible transportation providers to connect with customers and participate in a connected mobility network. If you operate a taxi, auto, passenger vehicle or other eligible transportation service, you can explore becoming part of the Bettermend transportation ecosystem, subject to applicable onboarding and service requirements.",
       btnText: "Join Transportation Network",
       btnHref: "/contact",
     },
     faqs: [
       {
-        q: "What is BetterMend Transportation?",
-        a: "BetterMend Transportation is a mobility service within the BetterMend super app ecosystem, designed to connect customers with local and regional transportation options.",
+        q: "What is Bettermend Transportation?",
+        a: "Bettermend Transportation is a mobility service within the Bettermend super app ecosystem, designed to connect customers with local and regional transportation options.",
       },
       {
         q: "What transportation options are available?",
-        a: "The BetterMend Transportation category is designed around options such as bikes, autos, prime sedans and seven seater cars, subject to availability and location.",
+        a: "The Bettermend Transportation category is designed around options such as bikes, autos, prime sedans and seven seater cars, subject to availability and location.",
       },
       {
-        q: "Can I use BetterMend for daily commuting?",
-        a: "BetterMend Transportation is designed to support everyday commuting and local travel requirements, subject to service availability in your area.",
+        q: "Can I use Bettermend for daily commuting?",
+        a: "Bettermend Transportation is designed to support everyday commuting and local travel requirements, subject to service availability in your area.",
       },
       {
-        q: "Does BetterMend offer auto transportation?",
-        a: "Autos are one of the transportation categories included within the BetterMend mobility ecosystem, subject to local availability.",
+        q: "Does Bettermend offer auto transportation?",
+        a: "Autos are one of the transportation categories included within the Bettermend mobility ecosystem, subject to local availability.",
       },
       {
-        q: "Does BetterMend offer sedan transportation?",
-        a: "Prime sedans are included within the BetterMend transportation offering, subject to availability and applicable service areas.",
+        q: "Does Bettermend offer sedan transportation?",
+        a: "Prime sedans are included within the Bettermend transportation offering, subject to availability and applicable service areas.",
       },
       {
         q: "Are seven seater vehicles available?",
-        a: "Seven seater cars are part of the BetterMend transportation category and may be available depending on location and vehicle availability.",
+        a: "Seven seater cars are part of the Bettermend transportation category and may be available depending on location and vehicle availability.",
       },
       {
-        q: "Does BetterMend provide regional transportation?",
-        a: "The BetterMend transportation vision includes local and regional mobility options. Actual service coverage depends on the operating area and available transportation providers.",
+        q: "Does Bettermend provide regional transportation?",
+        a: "The Bettermend transportation vision includes local and regional mobility options. Actual service coverage depends on the operating area and available transportation providers.",
       },
       {
-        q: "Does BetterMend have live GPS tracking?",
-        a: "The BetterMend transportation experience is designed to support location based trip visibility and tracking features where available.",
+        q: "Does Bettermend have live GPS tracking?",
+        a: "The Bettermend transportation experience is designed to support location based trip visibility and tracking features where available.",
       },
       {
-        q: "Does BetterMend provide SOS support?",
+        q: "Does Bettermend provide SOS support?",
         a: "Safety and support features may be available for applicable transportation services. Specific features depend on the service and operating location.",
       },
       {
-        q: "How much does BetterMend Transportation cost?",
+        q: "How much does Bettermend Transportation cost?",
         a: "Transportation pricing can vary depending on the service, vehicle category, location, trip details and applicable fare policies.",
       },
       {
-        q: "Is BetterMend Transportation available everywhere?",
-        a: "Service availability depends on location. BetterMend is expanding its transportation ecosystem progressively.",
+        q: "Is Bettermend Transportation available everywhere?",
+        a: "Service availability depends on location. Bettermend is expanding its transportation ecosystem progressively.",
       },
       {
-        q: "Can transportation providers join BetterMend?",
-        a: "Eligible transportation providers can explore becoming part of the BetterMend transportation ecosystem, subject to applicable onboarding and service requirements.",
+        q: "Can transportation providers join Bettermend?",
+        a: "Eligible transportation providers can explore becoming part of the Bettermend transportation ecosystem, subject to applicable onboarding and service requirements.",
       },
     ],
     cta: {
       h2: "Move around with a simpler experience.",
-      desc: "Explore BetterMend Transportation and discover a connected way to access everyday mobility.",
+      desc: "Explore Bettermend Transportation and discover a connected way to access everyday mobility.",
       tag: "Move with ease. Stay connected.",
     },
   },
@@ -224,11 +224,11 @@ const servicesData = {
     image: "/delivery.jpeg",
  
     summary:
-      "BetterMend Delivery is designed to make local shopping simpler by bringing multiple neighborhood businesses together in one delivery experience. Choose products from different participating stores, add them to one cart where supported, and receive your selected items through a connected local delivery service.",
+      "Bettermend Delivery is designed to make local shopping simpler by bringing multiple neighborhood businesses together in one delivery experience. Choose products from different participating stores, add them to one cart where supported, and receive your selected items through a connected local delivery service.",
     connectedOverview: {
       title: "A Better Way to Shop Locally",
       description:
-        "Sometimes what you need is available at different stores. Vegetables from one shop. Bakery items from another. Pharmacy essentials from somewhere else. BetterMend is designed to bring supported neighborhood stores into one connected shopping experience so customers can discover everyday products without managing separate orders across different platforms.",
+        "Sometimes what you need is available at different stores. Vegetables from one shop. Bakery items from another. Pharmacy essentials from somewhere else. Bettermend is designed to bring supported neighborhood stores into one connected shopping experience so customers can discover everyday products without managing separate orders across different platforms.",
    
     },
     optionsHeading: "Delivery Product Categories",
@@ -263,32 +263,32 @@ const servicesData = {
     pillars: [
       {
         title: "Multi Store Shopping Experience",
-        desc: "One of the core ideas behind BetterMend Delivery is multi vendor shopping. Where supported, customers can combine products from up to three participating neighborhood stores in one cart. A coordinated delivery experience can then bring the selected items together for delivery.",
+        desc: "One of the core ideas behind Bettermend Delivery is multi vendor shopping. Where supported, customers can combine products from up to three participating neighborhood stores in one cart. A coordinated delivery experience can then bring the selected items together for delivery.",
       },
       {
         title: "Local Stores, One Connected Marketplace",
-        desc: "BetterMend Delivery helps bring local businesses closer to customers through a connected digital marketplace. Instead of relying only on separate store visits or multiple ordering platforms, customers can discover participating neighborhood businesses through BetterMend. For local businesses, the platform creates another digital channel to reach customers in their community.",
+        desc: "Bettermend Delivery helps bring local businesses closer to customers through a connected digital marketplace. Instead of relying only on separate store visits or multiple ordering platforms, customers can discover participating neighborhood businesses through Bettermend. For local businesses, the platform creates another digital channel to reach customers in their community.",
       },
     ],
     features: [
       {
         title: "Designed for Faster Local Delivery",
-        desc: "BetterMend Delivery is designed around convenient local delivery and an efficient multi store fulfilment model. The intended service model can support fast doorstep delivery, including a target delivery window of 10 to 30 minutes for eligible orders and locations. Actual delivery time can depend on store preparation, distance, traffic, product availability, order size, weather and delivery partner availability.",
+        desc: "Bettermend Delivery is designed around convenient local delivery and an efficient multi store fulfilment model. The intended service model can support fast doorstep delivery, including a target delivery window of 10 to 30 minutes for eligible orders and locations. Actual delivery time can depend on store preparation, distance, traffic, product availability, order size, weather and delivery partner availability.",
       },
       {
         title: "Live Delivery Visibility",
-        desc: "BetterMend is designed to provide customers with useful delivery information throughout the order journey. Where supported, customers can receive live location and delivery updates through the platform. Tracking availability can depend on the delivery service, order status and operating area.",
+        desc: "Bettermend is designed to provide customers with useful delivery information throughout the order journey. Where supported, customers can receive live location and delivery updates through the platform. Tracking availability can depend on the delivery service, order status and operating area.",
       },
       {
         title: "Simple and Transparent Ordering",
-        desc: "Customers should be able to understand what they are ordering before completing a purchase. The BetterMend delivery experience is designed to provide relevant product, store, delivery and payment information during checkout. Applicable product prices, delivery charges, taxes and other fees can vary depending on the order and participating store.",
+        desc: "Customers should be able to understand what they are ordering before completing a purchase. The Bettermend delivery experience is designed to provide relevant product, store, delivery and payment information during checkout. Applicable product prices, delivery charges, taxes and other fees can vary depending on the order and participating store.",
       },
       {
-        title: "Part of the BetterMend Super App",
-        desc: "Delivery is one of the core service categories within the BetterMend super app ecosystem alongside Transportation, Workers and E Services. Together, these services are designed to create one connected experience for everyday needs.",
+        title: "Part of the Bettermend Super App",
+        desc: "Delivery is one of the core service categories within the Bettermend super app ecosystem alongside Transportation, Workers and E Services. Together, these services are designed to create one connected experience for everyday needs.",
       },
     ],
-    workflowHeading: "How BetterMend Delivery Works",
+    workflowHeading: "How Bettermend Delivery Works",
     workflow: [
       {
         step: "01",
@@ -323,30 +323,30 @@ const servicesData = {
     ],
     partnerSection: {
       title: "For Local Businesses & Delivery Partners",
-      desc: "Are you a local store, restaurant, bakery, pharmacy or other neighborhood business? BetterMend helps you reach nearby customers, showcase products, receive digital orders, and participate in local delivery. Delivery partners can also become part of the wider BetterMend ecosystem subject to onboarding and operating requirements.",
+      desc: "Are you a local store, restaurant, bakery, pharmacy or other neighborhood business? Bettermend helps you reach nearby customers, showcase products, receive digital orders, and participate in local delivery. Delivery partners can also become part of the wider Bettermend ecosystem subject to onboarding and operating requirements.",
       btnText: "Register as Merchant / Partner",
       btnHref: "/contact",
     },
     faqs: [
       {
-        q: "What is BetterMend Delivery?",
-        a: "BetterMend Delivery is a local multi vendor delivery service within the BetterMend super app ecosystem, designed to connect customers with participating neighborhood stores.",
+        q: "What is Bettermend Delivery?",
+        a: "Bettermend Delivery is a local multi vendor delivery service within the Bettermend super app ecosystem, designed to connect customers with participating neighborhood stores.",
       },
       {
         q: "Can I order from multiple stores in one cart?",
         a: "Where supported, customers can combine products from up to three participating neighborhood stores in one cart.",
       },
       {
-        q: "What can I order through BetterMend Delivery?",
+        q: "What can I order through Bettermend Delivery?",
         a: "Depending on location and participating stores, customers may find groceries, fresh food, bakery products, pharmacy items and other everyday essentials.",
       },
       {
-        q: "Can I order groceries through BetterMend?",
-        a: "Yes. Grocery products are one of the core categories supported by the BetterMend Delivery concept, subject to participating store and location availability.",
+        q: "Can I order groceries through Bettermend?",
+        a: "Yes. Grocery products are one of the core categories supported by the Bettermend Delivery concept, subject to participating store and location availability.",
       },
       {
-        q: "Can I order food through BetterMend?",
-        a: "Food and bakery products are part of the BetterMend Delivery offering, subject to participating businesses and local availability.",
+        q: "Can I order food through Bettermend?",
+        a: "Food and bakery products are part of the Bettermend Delivery offering, subject to participating businesses and local availability.",
       },
       {
         q: "Can I order pharmacy products?",
@@ -357,29 +357,29 @@ const servicesData = {
         a: "Where the feature is supported, customers can add products from up to three participating stores to one cart. A coordinated delivery process can then collect the selected items and deliver them together.",
       },
       {
-        q: "How fast is BetterMend Delivery?",
+        q: "How fast is Bettermend Delivery?",
         a: "The delivery model is designed around fast local fulfilment, with a target window of 10 to 30 minutes for eligible orders and locations. Actual delivery time can vary depending on operating conditions.",
       },
       {
         q: "Can I track my delivery?",
-        a: "Where supported, BetterMend is designed to provide live delivery and location updates through the platform.",
+        a: "Where supported, Bettermend is designed to provide live delivery and location updates through the platform.",
       },
       {
         q: "Are all stores available everywhere?",
-        a: "No. Participating stores and product availability depend on location and the BetterMend delivery network.",
+        a: "No. Participating stores and product availability depend on location and the Bettermend delivery network.",
       },
       {
-        q: "Does BetterMend charge a delivery fee?",
+        q: "Does Bettermend charge a delivery fee?",
         a: "Applicable delivery charges can vary depending on the order, location, store and delivery conditions. Relevant charges should be shown during checkout.",
       },
       {
-        q: "Can local businesses join BetterMend Delivery?",
-        a: "Eligible local businesses can explore participating in the BetterMend delivery ecosystem, subject to applicable onboarding and service requirements.",
+        q: "Can local businesses join Bettermend Delivery?",
+        a: "Eligible local businesses can explore participating in the Bettermend delivery ecosystem, subject to applicable onboarding and service requirements.",
       },
     ],
     cta: {
       h2: "Shop local. Discover more.",
-      desc: "Get what you need through one connected delivery experience. Explore BetterMend Delivery and discover everyday products from participating neighborhood businesses.",
+      desc: "Get what you need through one connected delivery experience. Explore Bettermend Delivery and discover everyday products from participating neighborhood businesses.",
       tag: "One cart. Multiple local stores. A simpler way to shop.",
     },
   },
@@ -395,11 +395,11 @@ const servicesData = {
     image: "/worker.jpeg",
 
     summary:
-      "Everyday life comes with jobs that need the right skills. Electrical work. Plumbing. Carpentry. Tutoring. Technical assistance. Freelance services. BetterMend Workers is designed to connect people with skilled professionals through a simple and trusted digital experience.",
+      "Everyday life comes with jobs that need the right skills. Electrical work. Plumbing. Carpentry. Tutoring. Technical assistance. Freelance services. Bettermend Workers is designed to connect people with skilled professionals through a simple and trusted digital experience.",
     connectedOverview: {
       title: "Professional Services, Made Simpler",
       description:
-        "Finding the right person for a job can often mean asking friends, searching online, making calls, and comparing different options. BetterMend is building a simpler way to discover professional services. The Workers ecosystem is designed to bring customers and skilled professionals together through one connected platform. From household repairs to learning support and technical requirements, the goal is simple: make it easier to find the right person for the job.",
+        "Finding the right person for a job can often mean asking friends, searching online, making calls, and comparing different options. Bettermend is building a simpler way to discover professional services. The Workers ecosystem is designed to bring customers and skilled professionals together through one connected platform. From household repairs to learning support and technical requirements, the goal is simple: make it easier to find the right person for the job.",
     
     },
     optionsHeading: "Skilled Trade & Professional Categories",
@@ -440,11 +440,11 @@ const servicesData = {
     pillars: [
       {
         title: "Built Around Local Professionals",
-        desc: "BetterMend Workers is designed around the people who provide valuable skills within local communities. The goal is to create a simple digital connection between customers who need help and professionals who can provide it. As the BetterMend ecosystem grows, the Workers category can support a wider range of professional services and local expertise.",
+        desc: "Bettermend Workers is designed around the people who provide valuable skills within local communities. The goal is to create a simple digital connection between customers who need help and professionals who can provide it. As the Bettermend ecosystem grows, the Workers category can support a wider range of professional services and local expertise.",
       },
       {
-        title: "Part of the BetterMend Super App",
-        desc: "Workers is one of the core BetterMend service categories alongside Transportation, Delivery and E Services, helping connect customers with professional services through one platform. One app. More of everyday life.",
+        title: "Part of the Bettermend Super App",
+        desc: "Workers is one of the core Bettermend service categories alongside Transportation, Delivery and E Services, helping connect customers with professional services through one platform. One app. More of everyday life.",
       },
     ],
     features: [
@@ -462,7 +462,7 @@ const servicesData = {
       },
       {
         title: "Created in Kerala. Built for the World.",
-        desc: "BetterMend was created in Kerala with an understanding of the everyday service needs of local communities, built with the ambition to scale across India and wider markets.",
+        desc: "Bettermend was created in Kerala with an understanding of the everyday service needs of local communities, built with the ambition to scale across India and wider markets.",
       },
     ],
     workflowHeading: "How the Workers Service Works",
@@ -470,7 +470,7 @@ const servicesData = {
       {
         step: "01",
         title: "Describe the service you need",
-        desc: "Tell BetterMend what kind of professional service you are looking for.",
+        desc: "Tell Bettermend what kind of professional service you are looking for.",
       },
       {
         step: "02",
@@ -490,61 +490,61 @@ const servicesData = {
       {
         step: "05",
         title: "Share your experience",
-        desc: "Customer feedback can help improve the overall service experience and the wider BetterMend ecosystem.",
+        desc: "Customer feedback can help improve the overall service experience and the wider Bettermend ecosystem.",
       },
     ],
     partnerSection: {
    
       title: "Are You a Skilled Professional?",
-      desc: "BetterMend is building opportunities for skilled professionals to connect with customers who need their services. If you are an electrician, plumber, carpenter, tutor, technician, freelancer or another service professional, you can explore becoming part of the BetterMend professional ecosystem. Build your presence. Connect with local demand. Grow your opportunities.",
+      desc: "Bettermend is building opportunities for skilled professionals to connect with customers who need their services. If you are an electrician, plumber, carpenter, tutor, technician, freelancer or another service professional, you can explore becoming part of the Bettermend professional ecosystem. Build your presence. Connect with local demand. Grow your opportunities.",
       btnText: "Join as a Verified Professional",
       btnHref: "/contact",
     },
     faqs: [
       {
-        q: "What is BetterMend Workers?",
-        a: "BetterMend Workers is a professional services category within the BetterMend super app ecosystem, designed to connect customers with local professionals for everyday service requirements.",
+        q: "What is Bettermend Workers?",
+        a: "Bettermend Workers is a professional services category within the Bettermend super app ecosystem, designed to connect customers with local professionals for everyday service requirements.",
       },
       {
-        q: "What types of professional services does BetterMend Workers cover?",
+        q: "What types of professional services does Bettermend Workers cover?",
         a: "The Workers category is designed around services such as electrical work, plumbing, carpentry, tutoring, technical assistance and freelance professional services.",
       },
       {
-        q: "Can I find an electrician through BetterMend?",
-        a: "Electrical services are one of the professional service categories planned within the BetterMend Workers ecosystem.",
+        q: "Can I find an electrician through Bettermend?",
+        a: "Electrical services are one of the professional service categories planned within the Bettermend Workers ecosystem.",
       },
       {
-        q: "Does BetterMend include plumbing services?",
-        a: "Plumbing is one of the professional service categories included within the BetterMend Workers ecosystem.",
+        q: "Does Bettermend include plumbing services?",
+        a: "Plumbing is one of the professional service categories included within the Bettermend Workers ecosystem.",
       },
       {
-        q: "Does BetterMend include carpentry services?",
-        a: "Carpentry is one of the professional service categories included within the BetterMend Workers ecosystem.",
+        q: "Does Bettermend include carpentry services?",
+        a: "Carpentry is one of the professional service categories included within the Bettermend Workers ecosystem.",
       },
       {
-        q: "Does BetterMend offer tutoring services?",
-        a: "Tutoring and learning support are included within the broader BetterMend Workers service category.",
+        q: "Does Bettermend offer tutoring services?",
+        a: "Tutoring and learning support are included within the broader Bettermend Workers service category.",
       },
       {
         q: "What are technical and freelance services?",
-        a: "Technical and freelance services refer to specialized professional requirements that may be provided by qualified professionals through the BetterMend ecosystem.",
+        a: "Technical and freelance services refer to specialized professional requirements that may be provided by qualified professionals through the Bettermend ecosystem.",
       },
       {
-        q: "How does Workers fit into the BetterMend super app?",
-        a: "Workers is one of the core BetterMend service categories alongside Transportation, Delivery and E Services, helping connect customers with professional services through one platform.",
+        q: "How does Workers fit into the Bettermend super app?",
+        a: "Workers is one of the core Bettermend service categories alongside Transportation, Delivery and E Services, helping connect customers with professional services through one platform.",
       },
       {
-        q: "Where is BetterMend from?",
-        a: "BetterMend was created in Kerala, India, with a broader ambition to build technology for communities in India and beyond.",
+        q: "Where is Bettermend from?",
+        a: "Bettermend was created in Kerala, India, with a broader ambition to build technology for communities in India and beyond.",
       },
       {
         q: "Is Workers available in every location?",
-        a: "Service availability and professional coverage can vary by location as the BetterMend ecosystem develops and expands.",
+        a: "Service availability and professional coverage can vary by location as the Bettermend ecosystem develops and expands.",
       },
     ],
     cta: {
       h2: "Need help with an everyday professional requirement?",
-      desc: "Explore the BetterMend Workers ecosystem and discover a simpler way to connect with local skills.",
+      desc: "Explore the Bettermend Workers ecosystem and discover a simpler way to connect with local skills.",
       tag: "Find the right service. Connect with the right professional.",
     },
   },
@@ -561,11 +561,11 @@ const servicesData = {
     image: "/e service.jpeg",
     
     summary:
-      "BetterMend E Services is designed to bring essential civic, public utility and professional services together through one simple digital platform. From electricity and water related payments to municipal services, civic documents and professional appointments, BetterMend aims to make everyday digital tasks easier to discover and manage.",
+      "Bettermend E Services is designed to bring essential civic, public utility and professional services together through one simple digital platform. From electricity and water related payments to municipal services, civic documents and professional appointments, Bettermend aims to make everyday digital tasks easier to discover and manage.",
     connectedOverview: {
       title: "One Place for Everyday Digital Services",
       description:
-        "Everyday public and professional services can often require different websites, offices, forms and processes. BetterMend is designed to bring selected services together through one connected digital experience. The goal is simple: make essential services easier to access while reducing unnecessary complexity.",
+        "Everyday public and professional services can often require different websites, offices, forms and processes. Bettermend is designed to bring selected services together through one connected digital experience. The goal is simple: make essential services easier to access while reducing unnecessary complexity.",
     
     },
     optionsHeading: "Digital Utility & Civic Categories",
@@ -606,17 +606,17 @@ const servicesData = {
     pillars: [
       {
         title: "Designed to Reduce Unnecessary Queues",
-        desc: "Many everyday services require people to spend time searching for information, visiting offices or managing separate processes. BetterMend E Services is designed to bring supported services into a more convenient digital experience. The aim is not to replace official authorities or service providers. It is to make supported digital access simpler for customers.",
+        desc: "Many everyday services require people to spend time searching for information, visiting offices or managing separate processes. Bettermend E Services is designed to bring supported services into a more convenient digital experience. The aim is not to replace official authorities or service providers. It is to make supported digital access simpler for customers.",
       },
       {
         title: "Digital Receipts & Payment Convenience",
-        desc: "Keeping records of important payments matters. Where supported, BetterMend E Services is designed to provide digital confirmation or official digital receipts for applicable transactions. Transparent payment methods and processing ensure peace of mind.",
+        desc: "Keeping records of important payments matters. Where supported, Bettermend E Services is designed to provide digital confirmation or official digital receipts for applicable transactions. Transparent payment methods and processing ensure peace of mind.",
       },
     ],
     features: [
       {
         title: "No Extra Platform Surcharges",
-        desc: "Where a service does not have an additional BetterMend service fee, transparent transaction details are shown before completion.",
+        desc: "Where a service does not have an additional Bettermend service fee, transparent transaction details are shown before completion.",
       },
       {
         title: "Instant Digital Receipts",
@@ -631,7 +631,7 @@ const servicesData = {
         desc: "Works alongside official authorities to simplify access without altering underlying governance guidelines.",
       },
     ],
-    workflowHeading: "How BetterMend E Services Works",
+    workflowHeading: "How Bettermend E Services Works",
     workflow: [
       {
         step: "01",
@@ -662,63 +662,63 @@ const servicesData = {
     partnerSection: {
      
       title: "For Service Providers and Professionals",
-      desc: "BetterMend is also designed to create a connected digital environment for eligible service providers and professionals. Doctors, experts, businesses and other eligible providers can participate in supported appointment or service categories. The goal is to create a simpler connection between people who need services and the providers who deliver them.",
+      desc: "Bettermend is also designed to create a connected digital environment for eligible service providers and professionals. Doctors, experts, businesses and other eligible providers can participate in supported appointment or service categories. The goal is to create a simpler connection between people who need services and the providers who deliver them.",
       btnText: "Partner with E-Services",
       btnHref: "/contact",
     },
     faqs: [
       {
-        q: "What is BetterMend E Services?",
-        a: "BetterMend E Services is a digital services category within the BetterMend super app ecosystem, designed to bring selected civic, public utility and professional services together through one platform.",
+        q: "What is Bettermend E Services?",
+        a: "Bettermend E Services is a digital services category within the Bettermend super app ecosystem, designed to bring selected civic, public utility and professional services together through one platform.",
       },
       {
-        q: "What services can I access through BetterMend E Services?",
+        q: "What services can I access through Bettermend E Services?",
         a: "Depending on availability, services may include electricity related payments, water authority payments, municipal taxes, e governance registrations, civic document support, public certificates, and doctor or professional appointments.",
       },
       {
-        q: "Can I pay my KSEB electricity bill through BetterMend?",
+        q: "Can I pay my KSEB electricity bill through Bettermend?",
         a: "KSEB electricity payment services are part of the E Services category and may be available subject to the applicable service and operating area.",
       },
       {
-        q: "Can I pay KWA water charges through BetterMend?",
+        q: "Can I pay KWA water charges through Bettermend?",
         a: "KWA water related payment services are included within the E Services category and may be available subject to applicable service availability.",
       },
       {
-        q: "Can I pay municipal taxes through BetterMend?",
-        a: "Selected municipal tax payment services may be supported through BetterMend E Services depending on the applicable municipality and service availability.",
+        q: "Can I pay municipal taxes through Bettermend?",
+        a: "Selected municipal tax payment services may be supported through Bettermend E Services depending on the applicable municipality and service availability.",
       },
       {
         q: "What are e governance services?",
         a: "E governance services refer to supported digital government and civic processes that can be accessed or requested through an online service experience.",
       },
       {
-        q: "Can BetterMend help with certificates and civic documents?",
-        a: "Selected public certificate and civic document related services may be supported through BetterMend E Services depending on the service and applicable requirements.",
+        q: "Can Bettermend help with certificates and civic documents?",
+        a: "Selected public certificate and civic document related services may be supported through Bettermend E Services depending on the service and applicable requirements.",
       },
       {
-        q: "Can I book a doctor through BetterMend?",
+        q: "Can I book a doctor through Bettermend?",
         a: "Doctor and professional appointment scheduling is part of the E Services category and may be available for supported providers and locations.",
       },
       {
-        q: "Does BetterMend charge extra fees for E Services?",
-        a: "Applicable fees depend on the selected service and provider requirements. Where a service does not have an additional BetterMend service fee, the applicable transaction details can be shown before completion.",
+        q: "Does Bettermend charge extra fees for E Services?",
+        a: "Applicable fees depend on the selected service and provider requirements. Where a service does not have an additional Bettermend service fee, the applicable transaction details can be shown before completion.",
       },
       {
         q: "Will I receive a digital receipt?",
-        a: "Where supported, BetterMend E Services is designed to provide digital confirmation or an applicable receipt for completed transactions.",
+        a: "Where supported, Bettermend E Services is designed to provide digital confirmation or an applicable receipt for completed transactions.",
       },
       {
         q: "Are E Services available everywhere?",
-        a: "Service availability depends on the specific service, location and applicable provider or authority. BetterMend is expanding its digital service ecosystem progressively.",
+        a: "Service availability depends on the specific service, location and applicable provider or authority. Bettermend is expanding its digital service ecosystem progressively.",
       },
       {
-        q: "Does BetterMend replace government departments?",
-        a: "No. BetterMend is designed to simplify access to supported digital services. Official authorities and service providers remain responsible for their respective services, requirements and processing.",
+        q: "Does Bettermend replace government departments?",
+        a: "No. Bettermend is designed to simplify access to supported digital services. Official authorities and service providers remain responsible for their respective services, requirements and processing.",
       },
     ],
     cta: {
       h2: "Make everyday digital services simpler.",
-      desc: "Explore BetterMend E Services and discover a more connected way to access supported civic, utility and professional services.",
+      desc: "Explore Bettermend E Services and discover a more connected way to access supported civic, utility and professional services.",
       tag: "Less searching. Less complexity. More convenience.",
     },
   },

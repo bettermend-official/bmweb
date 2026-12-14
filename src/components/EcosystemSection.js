@@ -16,7 +16,7 @@ export default function EcosystemSection() {
     user: {
       title: "Tailored Shopping Experience",
       description:
-        "BetterMend brings nearby shops and everyday essentials to your phone. Browse products by category, add items from multiple shops to one cart, and complete your purchase with a single checkout.",
+        "Bettermend brings nearby shops and everyday essentials to your phone. Browse products by category, add items from multiple shops to one cart, and complete your purchase with a single checkout.",
       points: [
         "Track your delivery in real time with live GPS updates from your delivery partner.",
       ],
@@ -24,7 +24,7 @@ export default function EcosystemSection() {
     vendor: {
       title: "Empower Neighborhood Merchants",
       description:
-        "BetterMend helps neighborhood merchants manage orders, products, and earnings in one place.",
+        "Bettermend helps neighborhood merchants manage orders, products, and earnings in one place.",
       points: [
         "Manage products and stock using a shared product catalog.",
         "Accept or reject orders based on current stock.",
@@ -35,7 +35,7 @@ export default function EcosystemSection() {
     delivery: {
       title: "Fair, Optimized Driver Earnings",
       description:
-        "The BetterMend delivery partner app helps drivers manage deliveries and navigate efficiently.",
+        "The Bettermend delivery partner app helps drivers manage deliveries and navigate efficiently.",
       points: [
         "See clear pricing based on delivery distance.",
         "Get delivery requests with routes planned for multiple stops.",
@@ -66,7 +66,7 @@ export default function EcosystemSection() {
           One Platform, Four <br className="hidden sm:inline" /> Integrated Apps
         </h2>
         <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-sans mb-2 font-medium">
-          BetterMend is built around a simple idea: the services people use every day should be easier to find, easier to access and easier to manage. From transportation and local delivery to skilled professionals and essential digital services, BetterMend brings different parts of everyday life together in one connected ecosystem. Simple is better.
+          Bettermend is built around a simple idea: the services people use every day should be easier to find, easier to access and easier to manage. From transportation and local delivery to skilled professionals and essential digital services, Bettermend brings different parts of everyday life together in one connected ecosystem. Simple is better.
         </p>
         <p className="text-xs sm:text-sm text-slate-500 font-semibold italic">
           One platform. Multiple services. One simpler experience.
@@ -101,7 +101,7 @@ export default function EcosystemSection() {
             <div className="relative w-full h-full scale-110 sm:scale-120 lg:scale-130 xl:scale-135 transform origin-center transition-transform duration-300">
               <Image
                 src="/experience.png"
-                alt="BetterMend App UI Mockup"
+                alt="Bettermend App UI Mockup"
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 50vw"

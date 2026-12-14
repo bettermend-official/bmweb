@@ -101,7 +101,7 @@ const searchableItems = [
   // Company & Support
   {
     id: "about",
-    title: "About BetterMend",
+    title: "About Bettermend",
     category: "Company",
     description: "Our vision, mission, and how we are solving fragmented rurban ecosystems.",
     href: "/about",
@@ -148,7 +148,7 @@ const searchableItems = [
     id: "privacy",
     title: "Privacy Policy",
     category: "Legal",
-    description: "How BetterMend collects, uses, and protects your personal information.",
+    description: "How Bettermend collects, uses, and protects your personal information.",
     href: "/privacy",
     badge: "Legal",
     keywords: ["privacy", "policy", "data protection", "security"],
@@ -299,12 +299,12 @@ export default function Navbar({ activePage = "home" }) {
               }`}
             />
 
-            {/* 1. Left: BetterMend Wordmark Logo */}
+            {/* 1. Left: Bettermend Wordmark Logo */}
             <Link href="/" className="flex items-center pl-1 sm:pl-2 group shrink-0 relative z-10">
               <div className="relative h-5 sm:h-6 w-28 sm:w-36 flex items-center">
                 <Image
                   src="/bettermend wordmark.png"
-                  alt="BetterMend Urban Services"
+                  alt="Bettermend Urban Services"
                   fill
                   priority
                   sizes="(max-width: 640px) 112px, 144px"

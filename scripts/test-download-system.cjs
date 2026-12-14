@@ -1,5 +1,5 @@
 /**
- * Comprehensive Test Suite for BetterMend Smart Download QR System
+ * Comprehensive Test Suite for Bettermend Smart Download QR System
  * -----------------------------------------------------------------
  * File: scripts/test-download-system.cjs
  *
@@ -39,7 +39,7 @@ function assert(condition, testName, details = "") {
 
 async function runTests() {
   console.log(`\n${BOLD}====================================================${RESET}`);
-  console.log(`${BOLD}  BetterMend Smart Download System Test Suite      ${RESET}`);
+  console.log(`${BOLD}  Bettermend Smart Download System Test Suite      ${RESET}`);
   console.log(`${BOLD}====================================================${RESET}\n`);
 
   // Dynamically import ES module from src/config/appStore.js
@@ -192,7 +192,7 @@ async function runTests() {
       if (isAppleStoreUrlValid(rawUrl)) {
         return Response.redirect(rawUrl.trim(), 307);
       }
-      return new Response("<html><body>BetterMend App Launching Very Soon for Apple App Store (iOS)</body></html>", {
+      return new Response("<html><body>Bettermend App Launching Very Soon for Apple App Store (iOS)</body></html>", {
         status: 200,
         headers: { ...NO_CACHE_HEADERS, "Content-Type": "text/html; charset=utf-8" },
       });
@@ -203,14 +203,14 @@ async function runTests() {
       if (isGooglePlayUrlValid(rawUrl)) {
         return Response.redirect(rawUrl.trim(), 307);
       }
-      return new Response("<html><body>BetterMend App Launching Very Soon for Google Play Store (Android)</body></html>", {
+      return new Response("<html><body>Bettermend App Launching Very Soon for Google Play Store (Android)</body></html>", {
         status: 200,
         headers: { ...NO_CACHE_HEADERS, "Content-Type": "text/html; charset=utf-8" },
       });
     }
 
     // 3. Desktop & Unsupported Devices (Smart Fallback Hub)
-    return new Response("<!DOCTYPE html><html><head><title>Download BetterMend App</title></head><body><h1>Get BetterMend</h1><a href=\"" + (config.googlePlayStoreUrl || "") + "\">Google Play</a><a href=\"" + (config.fallbackUrl || "https://bettermend.in") + "\">Explore Website</a></body></html>", {
+    return new Response("<!DOCTYPE html><html><head><title>Download Bettermend App</title></head><body><h1>Get Bettermend</h1><a href=\"" + (config.googlePlayStoreUrl || "") + "\">Google Play</a><a href=\"" + (config.fallbackUrl || "https://bettermend.in") + "\">Explore Website</a></body></html>", {
       status: 200,
       headers: { ...NO_CACHE_HEADERS, "Content-Type": "text/html; charset=utf-8" },
     });
@@ -260,7 +260,7 @@ async function runTests() {
   assert(res5.status === 200, "Scenario 5: Desktop User-Agent returns HTTP 200 (Smart Fallback Hub)");
   const body5 = await res5.text();
   assert(
-    body5.includes("Get BetterMend") && (body5.includes("Google Play") || body5.includes("Explore Website")),
+    body5.includes("Get Bettermend") && (body5.includes("Google Play") || body5.includes("Explore Website")),
     "Scenario 5: Returns Smart Download Hub for Desktop/fallback with direct links"
   );
 

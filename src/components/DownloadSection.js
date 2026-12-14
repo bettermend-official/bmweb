@@ -18,7 +18,7 @@ export default function DownloadSection() {
             </span>
 
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
-              Download <span className="text-gradient">BetterMend</span> Today
+              Download <span className="text-gradient">Bettermend</span> Today
             </h2>
 
             <p className="text-base sm:text-lg text-text-muted leading-relaxed">

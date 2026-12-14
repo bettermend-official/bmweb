@@ -20,11 +20,11 @@ export default function FaqPage() {
   const categoryHeaders = {
     all: {
       title: "ALL QUESTIONS & ANSWERS",
-      subtitle: "Comprehensive answers to common questions about BetterMend's super app and services.",
+      subtitle: "Comprehensive answers to common questions about Bettermend's super app and services.",
     },
     ecosystem: {
       title: "ECOSYSTEM & PLATFORM VISION",
-      subtitle: "Understand how the BetterMend ecosystem connects people, businesses, and essential services.",
+      subtitle: "Understand how the Bettermend ecosystem connects people, businesses, and essential services.",
     },
     services: {
       title: "SERVICES & COVERAGE",
@@ -46,68 +46,68 @@ export default function FaqPage() {
       id: "eco-1",
       category: ["ecosystem", "services"],
       q: "WHAT IS THE BETTERMEND ECOSYSTEM?",
-      a: "The BetterMend ecosystem connects customers, local businesses, skilled professionals, transportation providers and essential services through one digital platform.",
+      a: "The Bettermend ecosystem connects customers, local businesses, skilled professionals, transportation providers and essential services through one digital platform.",
     },
     // 2. Ecosystem FAQ 2
     {
       id: "eco-2",
       category: ["ecosystem", "services"],
       q: "HOW IS BETTERMEND DIFFERENT FROM A DELIVERY APP?",
-      a: "Delivery is one part of BetterMend. The platform is designed as a broader super app covering transportation, delivery, skilled workers and e services.",
+      a: "Delivery is one part of Bettermend. The platform is designed as a broader super app covering transportation, delivery, skilled workers and e services.",
     },
     // 3. Ecosystem FAQ 3
     {
       id: "eco-3",
       category: ["ecosystem", "community"],
       q: "WHO IS PART OF THE BETTERMEND ECOSYSTEM?",
-      a: "Customers, local businesses, skilled professionals, transportation providers and essential service providers can all be part of the BetterMend ecosystem.",
+      a: "Customers, local businesses, skilled professionals, transportation providers and essential service providers can all be part of the Bettermend ecosystem.",
     },
     // 4. Ecosystem FAQ 4
     {
       id: "eco-4",
       category: ["ecosystem", "community"],
       q: "HOW DOES BETTERMEND SUPPORT LOCAL BUSINESSES?",
-      a: "BetterMend aims to help local businesses build digital connections with nearby customers and take part in a connected regional service ecosystem.",
+      a: "Bettermend aims to help local businesses build digital connections with nearby customers and take part in a connected regional service ecosystem.",
     },
     // 5. Ecosystem FAQ 5
     {
       id: "eco-5",
       category: ["ecosystem", "community"],
       q: "HOW DOES BETTERMEND SUPPORT SKILLED WORKERS?",
-      a: "BetterMend connects skilled professionals with customers looking for services, helping create greater access to local demand.",
+      a: "Bettermend connects skilled professionals with customers looking for services, helping create greater access to local demand.",
     },
     // 6. Ecosystem FAQ 6
     {
       id: "eco-6",
       category: ["ecosystem", "services"],
       q: "IS BETTERMEND AVAILABLE EVERYWHERE IN INDIA?",
-      a: "Availability depends on location. BetterMend is expanding progressively, beginning with regional markets before moving toward wider coverage.",
+      a: "Availability depends on location. Bettermend is expanding progressively, beginning with regional markets before moving toward wider coverage.",
     },
     // 7. Ecosystem Origin & Vision
     {
       id: "eco-7",
       category: ["ecosystem"],
       q: "WHERE WAS BETTERMEND CREATED?",
-      a: "BetterMend was created in Kerala, India, with a vision to build technology for regional communities and eventually serve wider markets.",
+      a: "Bettermend was created in Kerala, India, with a vision to build technology for regional communities and eventually serve wider markets.",
     },
     {
       id: "eco-8",
       category: ["ecosystem"],
       q: "WHAT IS THE VISION OF BETTERMEND?",
-      a: "BetterMend aims to make everyday life simpler by connecting people, businesses, professionals, transportation providers, and essential services through one platform.",
+      a: "Bettermend aims to make everyday life simpler by connecting people, businesses, professionals, transportation providers, and essential services through one platform.",
     },
     // 8. Services FAQs
     {
       id: "faq-services-1",
       category: ["services"],
       q: "WHAT SERVICES ARE AVAILABLE ON BETTERMEND?",
-      a: "BetterMend brings together four core service areas: transportation, delivery, skilled workers and e services. Availability may vary by location as BetterMend expands.",
+      a: "Bettermend brings together four core service areas: transportation, delivery, skilled workers and e services. Availability may vary by location as Bettermend expands.",
     },
     {
       id: "faq-services-2",
       category: ["services"],
       q: "WHAT CAN I USE BETTERMEND FOR?",
-      a: "Depending on your location, you can use BetterMend to access transportation, order everyday essentials, find local professionals and access selected digital services.",
+      a: "Depending on your location, you can use Bettermend to access transportation, order everyday essentials, find local professionals and access selected digital services.",
     },
     // 9. Orders & Cart FAQs
     {
@@ -161,12 +161,12 @@ export default function FaqPage() {
         {/* H1 as specified in PDF */}
         <h1 className="text-3xl sm:text-5xl lg:text-[54px] font-black uppercase tracking-tight text-slate-950 font-montserrat leading-[1.05] mb-3">
           Everything You Need. <br />
-          One BetterMend.
+          One Bettermend.
         </h1>
 
         {/* Core Entity Description */}
         <p className="text-xs sm:text-base text-slate-600 font-roboto font-normal max-w-2xl mx-auto leading-relaxed mb-8">
-          BetterMend is a super app created in Kerala that brings transportation, delivery, skilled workers, and essential digital services together on one platform.
+          Bettermend is a super app created in Kerala that brings transportation, delivery, skilled workers, and essential digital services together on one platform.
         </p>
 
         {/* Category Filter Tabs (Pill Buttons) */}

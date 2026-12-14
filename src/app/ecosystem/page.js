@@ -182,7 +182,7 @@ export default function EcosystemPage() {
         </h1>
 
         <p className="text-xs sm:text-base text-slate-600 font-roboto font-normal max-w-2xl mx-auto leading-relaxed">
-          Connecting people, businesses, professionals and services through one simple platform. BetterMend brings together the different parts of everyday life, from local businesses and transportation to skilled professionals and essential services, creating a connected digital ecosystem for regional communities.
+          Connecting people, businesses, professionals and services through one simple platform. Bettermend brings together the different parts of everyday life, from local businesses and transportation to skilled professionals and essential services, creating a connected digital ecosystem for regional communities.
         </p>
 
         <div className="mt-3 flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold text-slate-500">
@@ -268,16 +268,16 @@ export default function EcosystemPage() {
         </div>
       </section>
 
-      {/* 4. What is the BetterMend ecosystem? & How the ecosystem works (Deep Navy Card) */}
+      {/* 4. What is the Bettermend ecosystem? & How the ecosystem works (Deep Navy Card) */}
       <section className="py-4 px-4 sm:px-6 lg:px-8 w-full max-w-[1536px] 2xl:max-w-[1720px] mx-auto">
         <div className="bg-[#030C54] selection:bg-white selection:text-[#030C54] rounded-[28px] sm:rounded-[38px] p-6 sm:p-12 lg:p-16 text-white shadow-2xl relative overflow-hidden">
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center relative z-10">
 
-            {/* Left: What is the BetterMend ecosystem? */}
+            {/* Left: What is the Bettermend ecosystem? */}
             <div className="lg:col-span-6 space-y-4 text-left">
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black uppercase font-heading tracking-tight text-white leading-tight">
-                What is the BetterMend ecosystem?
+                What is the Bettermend ecosystem?
               </h2>
 
               <p className="text-xs sm:text-sm text-white/85 leading-relaxed font-sans font-normal">
@@ -285,7 +285,7 @@ export default function EcosystemPage() {
               </p>
 
               <p className="text-xs sm:text-sm text-white/85 leading-relaxed font-sans font-normal">
-                BetterMend is building an integrated ecosystem where people discover and access services, businesses reach customers digitally, professionals connect their skills with local demand, transportation providers help people and goods move, and essential services become easier to access.
+                Bettermend is building an integrated ecosystem where people discover and access services, businesses reach customers digitally, professionals connect their skills with local demand, transportation providers help people and goods move, and essential services become easier to access.
               </p>
             </div>
 
@@ -300,7 +300,7 @@ export default function EcosystemPage() {
               </h3>
 
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-sans">
-                A local business joins BetterMend. Customers discover the business and purchase a product or request a service. Local workers and transportation providers help fulfil the need.
+                A local business joins Bettermend. Customers discover the business and purchase a product or request a service. Local workers and transportation providers help fulfil the need.
               </p>
 
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-sans">
@@ -584,7 +584,7 @@ export default function EcosystemPage() {
               </h3>
 
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-sans">
-                BetterMend is about more than convenience. It is about creating stronger connections within regional communities. When customers can discover local businesses, professionals can find nearby opportunities, and transportation connects people and services efficiently, technology can support regional economic development.
+                Bettermend is about more than convenience. It is about creating stronger connections within regional communities. When customers can discover local businesses, professionals can find nearby opportunities, and transportation connects people and services efficiently, technology can support regional economic development.
               </p>
 
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-sans">
@@ -601,7 +601,7 @@ export default function EcosystemPage() {
               </h3>
 
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-sans">
-                Kerala is where BetterMend&apos;s journey begins. Our understanding of regional communities, local businesses and everyday service needs shapes how we build.
+                Kerala is where Bettermend&apos;s journey begins. Our understanding of regional communities, local businesses and everyday service needs shapes how we build.
               </p>
 
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-sans">
@@ -634,7 +634,7 @@ export default function EcosystemPage() {
           </h2>
 
           <p className="text-xs sm:text-base text-white/85 max-w-xl mx-auto leading-relaxed font-sans mb-3">
-            Whether you are a customer, business, professional or service provider, there is a place for you in the BetterMend ecosystem.
+            Whether you are a customer, business, professional or service provider, there is a place for you in the Bettermend ecosystem.
           </p>
 
           <p className="text-xs sm:text-sm font-bold text-white/70 tracking-wider mb-8">
@@ -680,7 +680,7 @@ export default function EcosystemPage() {
                 {activeModal.badge || "FEATURE SPEC"}
               </span>
               <span className="text-xs font-bold text-slate-500 font-mono">
-                BetterMend Ecosystem
+                Bettermend Ecosystem
               </span>
             </div>
 

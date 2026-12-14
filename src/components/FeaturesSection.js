@@ -23,7 +23,7 @@ export default function FeaturesSection() {
       title: "Sector-Level Governance",
       color: "from-purple-500 to-pink-500",
       description:
-        "BetterMend operates via decentralized sector management. Dedicated Sector Admins onboard local shops, handle disputes, and maintain service standards locally for high accountability.",
+        "Bettermend operates via decentralized sector management. Dedicated Sector Admins onboard local shops, handle disputes, and maintain service standards locally for high accountability.",
       badge: "Decentralized Quality",
     },
   ];
@@ -41,7 +41,7 @@ export default function FeaturesSection() {
             What Makes Us <span className="text-gradient">Different</span>
           </h2>
           <p className="text-base sm:text-lg text-text-muted leading-relaxed">
-            BetterMend represents a hybrid local delivery infrastructure built to empower both shoppers and small neighborhood stores with enterprise-grade tech.
+            Bettermend represents a hybrid local delivery infrastructure built to empower both shoppers and small neighborhood stores with enterprise-grade tech.
           </p>
         </div>
 

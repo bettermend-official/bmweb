@@ -8,16 +8,16 @@ export default function FaqSection() {
 
   const faqs = [
     {
-      q: "What is BetterMend?",
-      a: "BetterMend is a super app designed to bring multiple everyday services together on one platform, including transportation, delivery, skilled workers and essential digital services.",
+      q: "What is Bettermend?",
+      a: "Bettermend is a super app designed to bring multiple everyday services together on one platform, including transportation, delivery, skilled workers and essential digital services.",
     },
     {
-      q: "What services are available on BetterMend?",
-      a: "BetterMend brings together four core service areas: transportation, delivery, skilled workers and e services. Availability may vary by location as BetterMend expands.",
+      q: "What services are available on Bettermend?",
+      a: "Bettermend brings together four core service areas: transportation, delivery, skilled workers and e services. Availability may vary by location as Bettermend expands.",
     },
     {
-      q: "Is BetterMend a delivery app?",
-      a: "Delivery is one part of the BetterMend ecosystem. BetterMend is being built as a broader super app connecting transportation, local delivery, skilled professionals and essential digital services.",
+      q: "Is Bettermend a delivery app?",
+      a: "Delivery is one part of the Bettermend ecosystem. Bettermend is being built as a broader super app connecting transportation, local delivery, skilled professionals and essential digital services.",
     },
     {
       q: "HOW DOES MULTI SHOP CART DELIVERY WORK?",

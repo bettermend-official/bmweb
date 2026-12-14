@@ -45,7 +45,7 @@ export default function ContactPage() {
       setSubmitting(false);
       setSubmitted(true);
       setToast({
-        message: "Thank you! Your ticket has been submitted to BetterMend Regional Desk.",
+        message: "Thank you! Your ticket has been submitted to Bettermend Regional Desk.",
         type: "success",
       });
       setTimeout(() => setToast(null), 5000);
@@ -161,7 +161,7 @@ export default function ContactPage() {
               </div>
               <div className="space-y-1 text-left">
                 <h4 className="text-base font-black font-heading text-slate-950">
-                  BetterMend Private Limited
+                  Bettermend Private Limited
                 </h4>
                 <p className="text-xs text-slate-600 leading-relaxed font-sans">
                   1st Floor, Chemilli Complex,<br />

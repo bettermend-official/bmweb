@@ -12,7 +12,7 @@ export default function OurServiceSection() {
       image: "/trasport.jpeg",
       buttonText: "Explore Transportation",
       description:
-        "Move around your city with ease. Book convenient local rides and transportation options for everyday travel, commuting and local journeys, all through the BetterMend app.",
+        "Move around your city with ease. Book convenient local rides and transportation options for everyday travel, commuting and local journeys, all through the Bettermend app.",
       link: "/services/transportation",
     },
     {
@@ -61,7 +61,7 @@ export default function OurServiceSection() {
               Everything You Need. One Simple App.
             </h2>
             <p className="text-xs sm:text-sm text-white/80 leading-relaxed font-sans">
-              BetterMend brings everyday services together in one place, from getting around and ordering essentials to finding trusted local professionals and accessing essential digital services. Instead of switching between multiple apps, BetterMend helps you discover, access and manage the services you need through one connected platform.
+              Bettermend brings everyday services together in one place, from getting around and ordering essentials to finding trusted local professionals and accessing essential digital services. Instead of switching between multiple apps, Bettermend helps you discover, access and manage the services you need through one connected platform.
             </p>
           </div>
 

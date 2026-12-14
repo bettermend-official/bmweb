@@ -17,7 +17,7 @@ export default function Footer() {
               <div className="relative h-7 sm:h-8 w-40 sm:w-48 flex items-center">
                 <Image
                   src="/bettermend wordmark.png"
-                  alt="BetterMend"
+                  alt="Bettermend"
                   fill
                   className="object-contain object-left group-hover:opacity-90 transition-opacity"
                 />

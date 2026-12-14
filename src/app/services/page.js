@@ -30,7 +30,7 @@ export default function ServicesPage() {
       shortDesc:
         "Convenient rides including bikes, autos, and 4-seater and 7-seater cars for daily commuting and local travel.",
       fullDesc:
-        "BetterMend's intra-city and regional transportation network gives you instant access to verified local taxi operators, sedans, luxury passenger vans, and auto dispatches with zero surge pricing and live GPS telemetry.",
+        "Bettermend's intra-city and regional transportation network gives you instant access to verified local taxi operators, sedans, luxury passenger vans, and auto dispatches with zero surge pricing and live GPS telemetry.",
       features: [
         "Bikes, autos, prime sedans & 7-seater cars",
         "Instant 5-minute local sector dispatch",
@@ -53,7 +53,7 @@ export default function ServicesPage() {
       shortDesc:
         "Verified electricians, plumbers, tutors, and freelancers available on demand, ensuring quality and trust.",
       fullDesc:
-        "Solve household electrical, plumbing, carpentry, tutoring, and freelance technical requirements on demand. Every service professional on the BetterMend network is vetted by local Sector Admins and standardized on pricing.",
+        "Solve household electrical, plumbing, carpentry, tutoring, and freelance technical requirements on demand. Every service professional on the Bettermend network is vetted by local Sector Admins and standardized on pricing.",
       features: [
         "Verified electricians, plumbers & freelancers",
         "On-demand emergency doorstep dispatch within 60 mins",
@@ -286,7 +286,7 @@ export default function ServicesPage() {
 
           <div className="text-center max-w-xl mx-auto mb-8 sm:mb-10">
             <h3 className="text-xl sm:text-2xl md:text-3xl font-black uppercase font-heading text-slate-950">
-              How BetterMend Works
+              How Bettermend Works
             </h3>
           </div>
 

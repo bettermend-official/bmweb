@@ -25,7 +25,7 @@ export default function HomePage() {
           {/* Background Image: Taxi & City Night */}
           <Image
             src="/heroimage.png"
-            alt="BetterMend Super App Taxi"
+            alt="Bettermend Super App Taxi"
             fill
             priority
             className="object-cover object-right sm:object-center"
@@ -65,7 +65,7 @@ export default function HomePage() {
                 className="text-white/95 font-roboto font-normal text-[15px] sm:text-[18px] lg:text-[21px] leading-[1.4] tracking-[0.01em] mb-3"
                 style={{ fontFamily: "'Roboto', sans-serif" }}
               >
-                Get the BetterMend App
+                Get the Bettermend App
               </p>
 
               <div className="flex flex-wrap items-center gap-3">

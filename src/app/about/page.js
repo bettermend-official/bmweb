@@ -83,7 +83,7 @@ export default function AboutPage() {
 
   const handleConnectClick = () => {
     setToast({
-      message: "Thank you for your interest in BetterMend! Our regional desk will connect with you.",
+      message: "Thank you for your interest in Bettermend! Our regional desk will connect with you.",
       type: "success",
     });
     setTimeout(() => setToast(null), 4500);
@@ -128,11 +128,11 @@ export default function AboutPage() {
               </div>
             </div>
 
-            {/* Right Image: BetterMend Headquarters */}
+            {/* Right Image: Bettermend Headquarters */}
             <div className="lg:col-span-6 relative w-full h-[300px] sm:h-[380px] lg:h-[440px] rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg group">
               <Image
                 src="/phlotofbettermend.jpg"
-                alt="BetterMend Headquarters Building"
+                alt="Bettermend Headquarters Building"
                 fill
                 priority
                 className="object-cover group-hover:scale-105 transition-transform duration-700"
@@ -206,7 +206,7 @@ export default function AboutPage() {
                 Solving the Fragmented Ecosystem
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-sans">
-                Conventional rurban markets suffer from siloed apps and disconnected logistics. BetterMend replaces this friction with one unified municipal super app.
+                Conventional rurban markets suffer from siloed apps and disconnected logistics. Bettermend replaces this friction with one unified municipal super app.
               </p>
             </div>
 

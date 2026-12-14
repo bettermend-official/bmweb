@@ -37,7 +37,7 @@ export default function DeleteAccountPage() {
             <div className="relative h-6 sm:h-7 w-32 sm:w-40 flex items-center">
               <Image
                 src="/bettermend wordmark.png"
-                alt="BetterMend Urban Services"
+                alt="Bettermend Urban Services"
                 fill
                 priority
                 className="object-contain object-left group-hover:opacity-95 transition-opacity"
@@ -63,7 +63,7 @@ export default function DeleteAccountPage() {
               User Data &amp; Account Deletion Request
             </h1>
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-sans">
-              Submit an official request to permanently delete your BetterMend account, location logs, customer profiles, and personal telemetry.
+              Submit an official request to permanently delete your Bettermend account, location logs, customer profiles, and personal telemetry.
             </p>
           </div>
 
@@ -74,7 +74,7 @@ export default function DeleteAccountPage() {
                 Important Account Deletion Notice:
               </h2>
               <p>
-                In accordance with Google Play Store guidelines regarding account and data protection, submitting this form initiates the permanent deletion of your BetterMend profile.
+                In accordance with Google Play Store guidelines regarding account and data protection, submitting this form initiates the permanent deletion of your Bettermend profile.
               </p>
               <p>
                 All personal identifiers, including location telemetry, search histories, saved addresses, and payment links (excluding legally mandated GST tax invoices) will be permanently purged from our PostgreSQL database clusters within 30 business days.

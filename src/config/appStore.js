@@ -1,5 +1,5 @@
 /**
- * BetterMend Mobile App Store Configuration
+ * Bettermend Mobile App Store Configuration
  * ------------------------------------------
  * Location: src/config/appStore.js
  *

@@ -1,11 +1,11 @@
 /**
- * BetterMend Branded Stylized Smart Download QR Code Generator
+ * Bettermend Branded Stylized Smart Download QR Code Generator
  * -------------------------------------------------------------
  * File: scripts/generate-qr.cjs
  *
- * Generates the permanent high-resolution QR code matching BetterMend's
+ * Generates the permanent high-resolution QR code matching Bettermend's
  * official flyer and business card branding:
- * - Color: BetterMend Deep Navy Blue (#030C54) on White (#FFFFFF)
+ * - Color: Bettermend Deep Navy Blue (#030C54) on White (#FFFFFF)
  * - Corner Finder Patterns: Smooth rounded outer frame with solid circular center pupil
  * - Data Modules: Soft rounded dots with high-density precision
  * - Error Correction Level: 'H' (High ~30% recovery for print durability)
@@ -34,12 +34,12 @@ const PNG_OUTPUT = path.resolve(__dirname, "../public/bettermend-download-qr.png
 const SVG_OUTPUT = path.resolve(__dirname, "../public/bettermend-download-qr.svg");
 
 const TARGET_SIZE = 1024;
-const NAVY_BLUE = "#030C54"; // Official BetterMend Brand Color
+const NAVY_BLUE = "#030C54"; // Official Bettermend Brand Color
 const WHITE = "#FFFFFF";
 
 async function generateBrandedQRCode() {
   console.log("=======================================================");
-  console.log("  BetterMend Branded Smart App Download QR Generator   ");
+  console.log("  Bettermend Branded Smart App Download QR Generator   ");
   console.log("=======================================================");
   console.log(`Target URL : ${PERMANENT_URL}`);
   console.log(`PNG Output : ${PNG_OUTPUT}`);
@@ -147,7 +147,7 @@ async function generateBrandedQRCode() {
   if (scanResult && scanResult.data === PERMANENT_URL) {
     console.log("✓ SUCCESS: QR code generated & verified successfully!");
     console.log(`  Decoded Target   : ${scanResult.data}`);
-    console.log(`  Design Style     : BetterMend Navy (#030C54) + Rounded Eyes + Circle Pupils`);
+    console.log(`  Design Style     : Bettermend Navy (#030C54) + Rounded Eyes + Circle Pupils`);
     console.log(`  Dimensions       : ${TARGET_SIZE} x ${TARGET_SIZE} pixels`);
     console.log(`  PNG File Size    : ${(pngBuffer.length / 1024).toFixed(2)} KB`);
     console.log(`  SVG File Size    : ${(svgContent.length / 1024).toFixed(2)} KB`);

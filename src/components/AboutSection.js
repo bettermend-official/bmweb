@@ -15,7 +15,7 @@ export default function AboutSection() {
             </h2>
 
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-sans">
-              BetterMend connects local businesses, taxi operators, skilled professionals, and customers through one easy to use platform. By bringing these services together, we help communities access what they need and create more opportunities for local people and businesses.
+              Bettermend connects local businesses, taxi operators, skilled professionals, and customers through one easy to use platform. By bringing these services together, we help communities access what they need and create more opportunities for local people and businesses.
             </p>
 
             <div className="pt-2">
@@ -29,11 +29,11 @@ export default function AboutSection() {
             </div>
           </div>
 
-          {/* Right Image (BetterMend Building Corner) */}
+          {/* Right Image (Bettermend Building Corner) */}
           <div className="lg:col-span-6 relative w-full h-[260px] sm:h-[340px] lg:h-[380px] rounded-2xl sm:rounded-3xl overflow-hidden shadow-md">
             <Image
               src="/phlotofbettermend.jpg"
-              alt="BetterMend Urban Services Innovation Hub"
+              alt="Bettermend Urban Services Innovation Hub"
               fill
               className="object-cover"
             />

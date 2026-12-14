@@ -15,9 +15,9 @@ const outfit = Outfit({
 });
 
 export const metadata = {
-  title: "BetterMend | Hyper-Local Shopping, Better Mended",
+  title: "Bettermend | Hyper-Local Shopping, Better Mended",
   description:
-    "BetterMend - Hyper-local multi-vendor shopping and delivery platform. Order from up to 3 local shops in one cart with real-time tracking.",
+    "Bettermend - Hyper-local multi-vendor shopping and delivery platform. Order from up to 3 local shops in one cart with real-time tracking.",
   icons: {
     icon: [
       { url: "/favicon_emblem_sq.png", type: "image/png" },

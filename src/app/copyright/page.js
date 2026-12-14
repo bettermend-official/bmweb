@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Copyright & Intellectual Property Notice | BetterMend",
+  title: "Copyright & Intellectual Property Notice | Bettermend",
   description: "Official Copyright and Intellectual Property Notice of Bettermend Private Limited.",
 };
 
@@ -17,7 +17,7 @@ export default function CopyrightPage() {
             <div className="relative h-6 sm:h-7 w-32 sm:w-40 flex items-center">
               <Image
                 src="/bettermend wordmark.png"
-                alt="BetterMend Urban Services"
+                alt="Bettermend Urban Services"
                 fill
                 priority
                 className="object-contain object-left group-hover:opacity-95 transition-opacity"
