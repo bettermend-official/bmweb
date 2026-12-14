@@ -102,6 +102,16 @@ export default function Footer() {
                   </Link>
                 </li>
                 <li>
+                  <Link href="/vendor" className="hover:text-white transition-colors">
+                    Vendor Partner
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/delivery-pilot" className="hover:text-white transition-colors">
+                    Delivery Pilot
+                  </Link>
+                </li>
+                <li>
                   <Link href="/faq" className="hover:text-white transition-colors">
                     FAQ
                   </Link>

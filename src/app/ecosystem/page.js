@@ -92,7 +92,8 @@ export default function EcosystemPage() {
       ],
       platformText: "Android Tablet & Web POS",
       buttonText: "EXPLORE VENDOR APP",
-      link: "/catalog",
+      modalCtaText: "Open Vendor Partner Page",
+      link: "/vendor",
       modalSpecs: {
         target: "Local shops and businesses serving their communities",
         capabilities: [
@@ -121,7 +122,8 @@ export default function EcosystemPage() {
       ],
       platformText: "Android Fleet Hub",
       buttonText: "BECOME A PARTNER",
-      link: "/contact",
+      modalCtaText: "Open Delivery Pilot Page",
+      link: "/delivery-pilot",
       modalSpecs: {
         target: "Transportation and delivery providers connecting people and goods",
         capabilities: [
@@ -717,11 +719,11 @@ export default function EcosystemPage() {
 
             <div className="flex flex-col sm:flex-row items-center gap-3">
               <Link
-                href="/catalog"
+                href={activeModal.link || "/contact"}
                 onClick={() => setActiveModal(null)}
                 className="w-full py-3 rounded-full bg-[#030C54] hover:bg-[#02083a] text-white font-black text-xs uppercase tracking-wider text-center transition-all shadow-md"
               >
-                Explore Catalog / POS
+                {activeModal.modalCtaText || activeModal.buttonText || "Explore More"}
               </Link>
               <Link
                 href="/contact"
