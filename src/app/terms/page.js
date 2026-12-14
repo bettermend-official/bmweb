@@ -2,8 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Terms and Conditions | Bettermend",
-  description: "Official Terms and Conditions of Bettermend Private Limited under the Information Technology Act, 2000.",
+  title: "Terms & Conditions | Bettermend Private Limited",
+  description:
+    "Review the official terms of use governing taxi bookings, online shopping, home services, vendor accounts, and delivery pilots on Bettermend in India.",
 };
 
 export default function TermsPage() {

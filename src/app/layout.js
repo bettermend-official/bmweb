@@ -15,9 +15,9 @@ const outfit = Outfit({
 });
 
 export const metadata = {
-  title: "Bettermend | Hyper-Local Shopping, Better Mended",
+  title: "Bettermend | The Regional Super App for Everyday Lifestyle",
   description:
-    "Bettermend - Hyper-local multi-vendor shopping and delivery platform. Order from up to 3 local shops in one cart with real-time tracking.",
+    "Bettermend is a regional super app for Kerala, India, connecting communities with everyday home services, local shopping, and taxi mobility on one platform.",
   icons: {
     icon: [
       { url: "/favicon_emblem_sq.png", type: "image/png" },

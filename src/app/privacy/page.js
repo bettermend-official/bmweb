@@ -2,8 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Privacy Policy | Bettermend",
-  description: "Official Privacy Policy of Bettermend Private Limited under the DPDP Act 2023.",
+  title: "Privacy Policy | Bettermend Private Limited",
+  description:
+    "Read how Bettermend Private Limited collects, uses, and protects personal data across the Bettermend customer, vendor, and delivery pilot apps in India.",
 };
 
 export default function PrivacyPage() {
